@@ -1,5 +1,6 @@
 import { Lock } from 'lucide-react';
 import { MESSAGES, PLACEHOLDERS } from '../../constants/messages';
+import { CARDHOLDER_LIMITS } from '../../constants/payment';
 import { Button } from '../common/Button';
 import { Input } from '../common/Input';
 import { AmountInput } from './AmountInput';
@@ -41,6 +42,7 @@ export function PaymentForm({
           type="text"
           autoComplete="cc-name"
           placeholder={PLACEHOLDERS.CARDHOLDER_NAME}
+          maxLength={CARDHOLDER_LIMITS.MAX_LENGTH}
           value={values.cardholderName}
           error={errors.cardholderName}
           disabled={isProcessing}

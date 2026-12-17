@@ -29,6 +29,7 @@ export function AmountInput({
         type="text"
         inputMode="decimal"
         placeholder={PLACEHOLDERS.AMOUNT}
+        maxLength={10}
         value={amount}
         error={error}
         disabled={disabled}

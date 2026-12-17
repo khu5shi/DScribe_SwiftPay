@@ -62,6 +62,7 @@ export function CardInput({ value, cardType, error, onChange, onBlur, disabled }
       inputMode="numeric"
       autoComplete="cc-number"
       placeholder={PLACEHOLDERS.CARD_NUMBER}
+      maxLength={23}
       value={value}
       error={error}
       disabled={disabled}

@@ -12,7 +12,7 @@ export const Input = forwardRef(function Input(
 
   return (
     <div className="w-full">
-      <label htmlFor={id} className="mb-1.5 block text-sm font-medium text-slate-800">
+      <label htmlFor={id} className="mb-1.5 block truncate text-sm font-medium text-slate-800">
         {label}
       </label>
       <div className="relative">

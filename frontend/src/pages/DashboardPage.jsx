@@ -74,7 +74,7 @@ export function DashboardPage() {
 
       {status === PAYMENT_STATUSES.IDLE ? (
         <div className="grid grid-cols-1 gap-5 lg:grid-cols-[1.2fr_0.9fr] lg:items-start lg:gap-6">
-          <div className="order-first space-y-4 lg:order-last">
+          <div className="order-first min-w-0 space-y-4 lg:order-last">
             <CardPreview
               cardNumber={form.values.cardNumber}
               cardholderName={form.values.cardholderName}
@@ -103,7 +103,7 @@ export function DashboardPage() {
             </div>
           </div>
 
-          <div>
+          <div className="min-w-0">
             <PaymentForm
               form={form}
               isProcessing={false}
