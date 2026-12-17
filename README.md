@@ -4,7 +4,8 @@ A production-quality React payment gateway simulation demonstrating real-world c
 
 ## Live Demo
 
-- **Live URL:** _Pending Vercel deployment (SPA rewrite configured in `vercel.json`)_
+- **Live URL:** https://dscribe-swiftpay.vercel.app/
+- **Repository:** https://github.com/khu5shi/DScribe_SwiftPay
 
 ## Tech Stack
 
@@ -77,4 +78,4 @@ Append `?gateway=` to the URL when running `npm run dev`:
 - **Simulated gateway:** `processPayment` uses `setTimeout` (2s normal, 8s timeout) with randomized 60% / 25% / 15% outcomes; no real network or payment processor is called.
 - **In-memory sensitive data:** Full card number and CVV are held only in Zustand memory for retries during the active session and are cleared on success, after the 3rd failed/timed-out attempt, or on New payment. Consequently, retry is not offered after a page refresh.
 - **Currency selection:** Switching between INR (`en-IN`) and USD (`en-US`) changes display/formatting without currency conversion.
-- **Deployment & browser verification:** `vercel.json` is included for SPA routing on Vercel; pushing to GitHub, deploying to Vercel, and manual visual inspection in a live browser at 375px/1280px are left to be run after approval.
+- **SPA Routing:** `vercel.json` is configured for monorepo builds (`frontend/dist`) and direct route refreshes on `/history` and `/history/:id`.
